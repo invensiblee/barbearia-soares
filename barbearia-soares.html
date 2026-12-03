@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbearia Soares — Rio Verde, GO (demo)</title>
+<style>
+:root{--bg:#f6f1e9;--surface:#fffaf2;--text:#1c1a17;--muted:#6b645a;--accent:#b8862f;--dark:#16130f;--line:#e3d9c8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121010;--surface:#1c1917;--text:#f3ece0;--muted:#a59b8c;--accent:#d4a24a;--dark:#0a0908;--line:#2c2823;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121010;--surface:#1c1917;--text:#f3ece0;--muted:#a59b8c;--accent:#d4a24a;--dark:#0a0908;--line:#2c2823;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.hero{background:var(--dark);color:#f3ece0;text-align:center;padding:64px 20px 56px}
+.hero .tag{letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;color:#d4a24a}
+.hero h1{font-size:clamp(2.2rem,8vw,3.6rem);margin:.4em 0 .2em;font-weight:700}
+.hero p{max-width:480px;margin:0 auto 1.6em;color:#c9bfae}
+.stars{color:#d4a24a;letter-spacing:.1em}
+.btn{display:inline-block;background:var(--accent);color:#16130f;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1rem}
+.btn.ghost{background:transparent;border:1px solid var(--accent);color:var(--accent);margin-left:8px}
+section{padding:44px 0}
+h2{font-size:1.6rem;margin:0 0 .3em}
+.sub{color:var(--muted);margin:0 0 1.4em}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:.2em 0 .3em;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.ico{font-size:1.6rem}
+.stats{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.stat{border:1px solid #3a342c;border-radius:12px;padding:10px 18px}
+.stat b{display:block;font-size:1.4rem;color:#d4a24a}
+.unit h3{margin-top:0}
+.unit a{color:var(--accent);font-weight:700}
+.hrs{margin:.6em 0 0;padding:0;list-style:none;font-size:.92rem;color:var(--muted)}
+.hrs li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:3px 0}
+footer{background:var(--dark);color:#a59b8c;text-align:center;padding:28px 20px;font-size:.85rem}
+.demo{background:var(--accent);color:#16130f;text-align:center;font-size:.8rem;padding:6px 10px}
+@media(max-width:480px){.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="demo sans">Prévia de demonstração — site não oficial</div>
+
+<header class="hero">
+  <div class="sans tag">Rio Verde · Goiás</div>
+  <h1>Barbearia Soares</h1>
+  <p>Corte e barba com atenção aos detalhes, em dois endereços no Morada do Sol.</p>
+  <div class="sans">
+    <a class="btn" href="https://wa.me/5564992699242?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." >Agendar pelo WhatsApp</a>
+    <a class="btn ghost" href="#unidades">Ver endereços</a>
+  </div>
+  <div class="stats sans">
+    <div class="stat"><b>5,0 <span class="stars">★★★★★</span></b>no Google Maps</div>
+    <div class="stat"><b>449+</b>avaliações (unidade 3)</div>
+    <div class="stat"><b>6 dias</b>por semana</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <p class="sub sans">Exemplos para a demonstração — o dono ajusta a lista e os preços.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">✂️</div><h3>Corte masculino</h3><p>Tesoura e máquina, do clássico ao moderno.</p></div>
+      <div class="card"><div class="ico">🪒</div><h3>Barba</h3><p>Desenho, navalha e acabamento.</p></div>
+      <div class="card"><div class="ico">💈</div><h3>Corte + barba</h3><p>O combo completo numa só visita.</p></div>
+      <div class="card"><div class="ico">👦</div><h3>Atendimento infantil</h3><p>Paciência e cuidado com os pequenos, como relatam clientes.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>O que dizem os clientes</h2>
+    <p class="sub sans">Avaliações de clientes no Google Maps.</p>
+    <div class="grid">
+      <div class="card"><p>“Levei meu filho, que tem TEA, e foi muito bem atendido, com atenção e respeito.”</p></div>
+      <div class="card"><p>Nota máxima de centenas de clientes nas duas unidades.</p></div>
+    </div>
+  </section>
+
+  <section id="unidades">
+    <h2>Unidades</h2>
+    <p class="sub sans">Fechado aos domingos.</p>
+    <div class="grid">
+      <div class="card unit">
+        <h3>Soares 3 — Av. José Valter</h3>
+        <p class="sans">Morada do Sol, Rio Verde – GO</p>
+        <ul class="hrs sans">
+          <li><span>Seg a Qui</span><span>8h – 21h</span></li>
+          <li><span>Sexta</span><span>8h – 20h</span></li>
+          <li><span>Sábado</span><span>8h – 21h</span></li>
+        </ul>
+        <p class="sans" style="margin-top:12px"><a href="https://wa.me/5564992699242">(64) 99269-9242</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Soares+3+Rio+Verde+GO">Mapa</a></p>
+      </div>
+      <div class="card unit">
+        <h3>Soares 2 — R. Rozulino Campos</h3>
+        <p class="sans">Qd 2, nº 420, Morada do Sol, Rio Verde – GO</p>
+        <ul class="hrs sans">
+          <li><span>Seg a Sáb</span><span>8h – 20h</span></li>
+        </ul>
+        <p class="sans" style="margin-top:12px"><a href="https://wa.me/5564992332570">(64) 99233-2570</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Soares+2+Rio+Verde+GO">Mapa</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sans">
+  Barbearia Soares · Rio Verde, Goiás<br>
+  Demonstração criada com dados públicos do Google Maps. Não é o site oficial.
+</footer>
+</body>
+</html>
